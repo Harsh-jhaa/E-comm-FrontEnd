@@ -26,3 +26,5 @@ const ProductsGrid = ({ products }) => {
 };
 
 export default ProductsGrid;
+
+

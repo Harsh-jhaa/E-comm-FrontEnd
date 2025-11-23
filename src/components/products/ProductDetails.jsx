@@ -1,82 +1,82 @@
 import React, { useEffect } from 'react';
 import { toast } from 'sonner';
 import ProductsGrid from './ProductsGrid';
-const selectedProduct = {
-  name: 'Stylish Jacket',
-  price: 79.99,
-  originalPrice: 99.99,
-  description:
-    'A stylish jacket perfect for all seasons. Made from high-quality materials to ensure comfort and durability.',
-  brand: 'FashionCo',
-  material: '100% Cotton',
-  sizes: ['S', 'M', 'L', 'XL'],
-  colors: ['Red', 'Blue', 'Green'],
-  images: [
-    {
-      url: 'https://picsum.photos/500/500?random=1',
-      altText: 'Product Image 1',
-    },
-    {
-      url: 'https://picsum.photos/500/500?random=2',
-      altText: 'Product Image 2',
-    },
-  ],
-};
-
-const similarProducts = [
-  {
-    _id: '1',
-    name: 'Classic T-Shirt',
-    price: 29.99,
-    images: [
-      {
-        url: 'https://picsum.photos/500/500?random=2',
-        altText: 'Classic T-Shirt Image',
-      },
-    ],
-  },
-  {
-    _id: '2',
-    name: 'Classic T-Shirt',
-    price: 29.99,
-    images: [
-      {
-        url: 'https://picsum.photos/500/500?random=11',
-        altText: 'Classic T-Shirt Image',
-      },
-    ],
-  },
-  ,
-  {
-    _id: '3',
-    name: 'Classic T-Shirt',
-    price: 29.99,
-    images: [
-      {
-        url: 'https://picsum.photos/500/500?random=12',
-        altText: 'Classic T-Shirt Image',
-      },
-    ],
-  },
-  ,
-  {
-    _id: '4',
-    name: 'Classic T-Shirt',
-    price: 29.99,
-    images: [
-      {
-        url: 'https://picsum.photos/500/500?random=13',
-        altText: 'Classic T-Shirt Image',
-      },
-    ],
-  },
-];
 const ProductDetails = () => {
   const [mainImage, setMainImage] = React.useState(null);
   const [selectedSize, setSelectedSize] = React.useState('');
   const [selectedColor, setSelectedColor] = React.useState('');
   const [quantity, setQuantity] = React.useState(1);
   const [isButtonDisabled, setIsButtonDisabled] = React.useState(false);
+  const selectedProduct = {
+    name: 'Stylish Jacket',
+    price: 79.99,
+    originalPrice: 99.99,
+    description:
+      'A stylish jacket perfect for all seasons. Made from high-quality materials to ensure comfort and durability.',
+    brand: 'FashionCo',
+    material: '100% Cotton',
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Red', 'Blue', 'Green'],
+    images: [
+      {
+        url: 'https://picsum.photos/500/500?random=1',
+        altText: 'Product Image 1',
+      },
+      {
+        url: 'https://picsum.photos/500/500?random=2',
+        altText: 'Product Image 2',
+      },
+    ],
+  };
+
+  const similarProducts = [
+    {
+      _id: '1',
+      name: 'Classic T-Shirt',
+      price: 29.99,
+      images: [
+        {
+          url: 'https://picsum.photos/500/500?random=2',
+          altText: 'Classic T-Shirt Image',
+        },
+      ],
+    },
+    {
+      _id: '2',
+      name: 'Classic T-Shirt',
+      price: 29.99,
+      images: [
+        {
+          url: 'https://picsum.photos/500/500?random=11',
+          altText: 'Classic T-Shirt Image',
+        },
+      ],
+    },
+    ,
+    {
+      _id: '3',
+      name: 'Classic T-Shirt',
+      price: 29.99,
+      images: [
+        {
+          url: 'https://picsum.photos/500/500?random=12',
+          altText: 'Classic T-Shirt Image',
+        },
+      ],
+    },
+    ,
+    {
+      _id: '4',
+      name: 'Classic T-Shirt',
+      price: 29.99,
+      images: [
+        {
+          url: 'https://picsum.photos/500/500?random=13',
+          altText: 'Classic T-Shirt Image',
+        },
+      ],
+    },
+  ];
 
   useEffect(() => {
     if (selectedProduct?.images?.length > 0) {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { IoColorFill } from 'react-icons/io5';
+
 import { RiDeleteBin3Fill } from 'react-icons/ri';
 
 const CartContent = () => {
@@ -61,7 +61,7 @@ const CartContent = () => {
   ];
 
   return (
-    <div>
+    <div className='space-y-4 overflow-y-scroll'>
       {cartItems.map((item, index) => (
         <div
           key={index}

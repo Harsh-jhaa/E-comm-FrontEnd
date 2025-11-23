@@ -32,7 +32,7 @@ const Navbar = () => {
         {/* center - navigation links */}
         <div className='hidden md:flex space-x-6'>
           <Link
-            to='#'
+            to='/collections/all'
             className='text-gray-600 hover:text-black text-sm font-medium uppercase'
           >
             MEN
@@ -90,7 +90,7 @@ const Navbar = () => {
 
       {/* mobile navigation drawer */}
       <div
-        className={`fixed top-0 left-0 w-3/4 sm:w-1/2 md:w-1/3 h-full bg-white shadow-lg transform transition-transform duration-300 ${
+        className={`fixed top-0 left-0 w-3/4 sm:w-1/2 md:w-1/3 h-full z-50 bg-white shadow-lg transform transition-transform duration-300 ${
           navDrawerOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
@@ -103,7 +103,7 @@ const Navbar = () => {
           <h2 className='text-xl font-semibold mb-4'>Menu</h2>
           <nav className='space-y-4'>
             <Link
-              to={'#'}
+              to={'/collections/all'}
               onClick={toggleNavDrawer}
               className='block text-gray-600 hover:text-black uppercase'
             >
