@@ -39,7 +39,7 @@ const GenderCollectionSection = () => {
             </h2>
             <Link
               to={'/collections/all?gender=Men'}
-              className='text-gray-900 underline'
+              className='text-gray-900 underline '
             >
               Shop Now
             </Link>
